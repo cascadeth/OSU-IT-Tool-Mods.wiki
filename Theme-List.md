@@ -3,10 +3,10 @@ Here shall be the lists of themes organized under the user who submitted them.  
 ***
 
 ### username:
-#### Tool - theme name
+#### Tool name - theme name
 picturesgohere
 
-#### Tool - theme name
+#### Tool name - theme name
 pictures
 
 
