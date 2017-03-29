@@ -26,6 +26,7 @@ So you found a style you like, here's how to install it!
 
 4.  Hit save.  You're done!
 
+***
 
-Steps for a script:
+### Steps for a script:
 1. Get really good
