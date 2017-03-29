@@ -10,7 +10,7 @@ So you found a style you like, here's how to install it!
 
 1. Install Stylish (you may need to restart you browser after adding it)
 
-    i. If you're using Chrome (which you should be if you work at the Service Desk anyways) you can install Stylish through: [here](https://chrome.google.com/webstore/detail/stylish-custom-themes-for/fjnbnpbmkenffdnngjfgmeleoegfcffe?hl=en)
+    1. If you're using Chrome (which you should be if you work at the Service Desk anyways) you can install Stylish through: [here](https://chrome.google.com/webstore/detail/stylish-custom-themes-for/fjnbnpbmkenffdnngjfgmeleoegfcffe?hl=en)
 
 2. Find the style you would like to install (you have a few choices:)
 
