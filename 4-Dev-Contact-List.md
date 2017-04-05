@@ -3,12 +3,12 @@ This is the list of devs, and their contact information.  Please be respectful o
 
 ## Mods
 
-**Max Schmidt/cascadeth**  _Student Field/Call Center Technician_  
+**Max Schmidt, github: cascadeth**  _Student Field/Call Center Technician_  
 _Email:_ cascadeth@gmail.com  
 _Slack:_ @thel_vadam  
 
 
 ## Devs
 
-**Gina Phipps/ginafish**  _Student Call Center Technician_  
+**Gina Phipps, github: ginafish**  _Student Call Center Technician_  
 _Slack:_ @phippsgina
