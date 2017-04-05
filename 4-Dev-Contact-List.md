@@ -1,4 +1,4 @@
-This is the list of devs, and their contact information.  Please be respectful of devs longer working at the university - they will no longer have access to the tools that we use here, so they would have a difficult time fulfilling any requests.
+This is the list of devs, and their contact information.  Please be respectful of devs longer working at the university - they will no longer have access to the tools that we use here, so they would have a difficult time fulfilling any requests.  Also, please submit an issue if you are requesting a change, and then _only if they are a current employee and are not marked as not wishing to be contacted_ assign the issue to the author.
 
 
 ## Mods
