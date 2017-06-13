@@ -22,11 +22,31 @@ So you found a style you like, here's how to install it!
 
 3. Open Stylish (will have image of icon later), and click "Create New Style"
 
-    * Since we will be asking people to export a Mozilla CSS version of their code, you should be able to just hit the "import" button.
+    * If it is a non-Mozilla CSS style:
+
+        1. Create a new style in Stylish.
+
+        2. Paste the code from the theme that you wish to install into the code section.
+
+        3. Enter a name and modify the "applies to" to match what is in the theme's README.
+
+    * If it is a a Mozilla CSS style:
+
+        1. Create a new style in Stylish.
+
+        2. Hit "Import" on the left, paste the theme's code into the window, and then hit "Overwrite style" or "Append to style".
+
+        3. Add a name, if needed.  The "Applies to" should be set from the import.
 
 4.  Hit save.  You're done!
 
 ***
 
 ### Steps for a script:
-1. Get really good
+1. Install [tampermonkey](https://chrome.google.com/webstore/detail/tampermonkey/dhdgffkkebhmkfjojejmpbldmpobfkfo?hl=en)
+
+2. Hit the button that looks like a page with a plus mark.
+
+3. Paste the code in.
+
+4. Hit the blue floppy icon to save.
