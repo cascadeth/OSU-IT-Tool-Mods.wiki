@@ -18,7 +18,7 @@ So you found a style you like, here's how to install it!
 
     * To download the repository to your computer as a .zip file, hit the "Clone or download button", choose "Download ZIP", unzip the file once it's downloaded, and then look for the styles you want
 
-    * "Advanced" method (that is recommended if you plan to submit your own code): Using Git!  Honestly, will probably make a separate wiki page for howToGit.
+    * "Advanced" method (this is recommended if you plan to submit your own code): Using Git!  Honestly, will probably make a separate wiki page for howToGit.
 
 3. Open Stylish (will have image of icon later), and click "Create New Style"
 
