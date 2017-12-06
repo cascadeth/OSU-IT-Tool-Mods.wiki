@@ -12,3 +12,6 @@ _Slack:_ @thel_vadam
 
 **Gina Phipps, ginafish**  _Student Call Center Technician_  
 _Slack:_ @phippsgina
+
+**John Pelkey, G33K5QU4D** _Student Call Center Technician_
+_Slack:_ @pelkeyj
