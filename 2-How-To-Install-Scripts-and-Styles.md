@@ -10,7 +10,7 @@ So you found a style you like, here's how to install it!
 
 1. Install Stylus (you may need to restart you browser after adding it)
 
-    1. If you're using Chrome (which you should be if you work at the Service Desk anyways) you can install Stylish through: [here](https://chrome.google.com/webstore/detail/stylus/clngdbkpkpeebahjckkjfobafhncgmne)
+    1. If you're using Chrome (which you should be if you work at the Service Desk anyways) you can install Stylus through: [here](https://chrome.google.com/webstore/detail/stylus/clngdbkpkpeebahjckkjfobafhncgmne)
 
 2. Find the style you would like to install (you have a few choices)
 
