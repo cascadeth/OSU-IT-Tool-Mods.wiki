@@ -5,7 +5,7 @@ This is the list of devs, and their contact information.  Please be respectful o
 **Max Schmidt, cascadeth** --- _Service Desk Student Lead (Field) Technician_  
 * _Email:_ cascadeth@gmail.com
 * _Slack:_ @schmidt
-* _Status:_ Active, Reviewer
+* _Status:_ Owner, Reviewer, Active
 
 
 ## Devs
@@ -33,4 +33,5 @@ This is the list of devs, and their contact information.  Please be respectful o
 * **AFK** - May be on leave (taking time off, on internship, etc).
 * **ES** - (Extended Service) Not Active, but still supporting their styles and scripts.
 * **Gone** - Is no longer associated with OSU IT (thus don't have access to the tools), or willing to keep up with the repo. 
+* **Owner** - The repository's owner.  Self explanatory. 
 * **Reviewer** - Is capable of providing reviews to pull requests, and thus their approvals/denials. 
