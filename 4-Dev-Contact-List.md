@@ -27,7 +27,7 @@ This is the list of devs, and their contact information.  Please be respectful o
 * _Status:_ AFK
 
 
-### Dev Statuses
+## Dev Statuses
 
 * **Active** - Actively updating and contributing styles and scripts.
 * **AFK** - May be on leave (taking time off, on internship, etc).
