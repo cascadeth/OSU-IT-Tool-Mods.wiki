@@ -45,7 +45,7 @@ So you found a style you like, here's how to install it!
 ### Steps for a script: (Need to update)
 1. Install [tampermonkey](https://chrome.google.com/webstore/detail/tampermonkey/dhdgffkkebhmkfjojejmpbldmpobfkfo?hl=en)
 
-2. Navigate to the script that you would like to install in our GitHub repository and open it up.
+2. Navigate to the script that you would like to install in this repository and open it up.
 
 3. Click on the button that says "Raw".
 
