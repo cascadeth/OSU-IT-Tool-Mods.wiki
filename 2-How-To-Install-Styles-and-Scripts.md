@@ -46,6 +46,7 @@ So you found a style you like, here's how to install it!
 1. Install [tampermonkey](https://chrome.google.com/webstore/detail/tampermonkey/dhdgffkkebhmkfjojejmpbldmpobfkfo?hl=en)
 
 Note: tampermonkey has extensions for both Chrome and Firefox. The Firefox version is called "Greasemonkey"
+
 2. Navigate to the script that you would like to install in this repository and open it up.
 
 3. Click on the button that says "Raw".
