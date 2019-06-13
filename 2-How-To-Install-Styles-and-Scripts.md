@@ -1,4 +1,4 @@
-So you found a style you like, here's how to install it!
+So you found a style or script that you like, here's how to install it!
 
 **Unless otherwise specified** in a readme in the directory for the style or script, below will be the instructions for installing any style or script in this repository.
 
