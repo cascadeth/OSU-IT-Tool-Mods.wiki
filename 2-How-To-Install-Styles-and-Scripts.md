@@ -42,7 +42,7 @@ So you found a style you like, here's how to install it!
 
 ***
 
-### Steps for a script: (Need to update)
+### Steps for a script:
 1. Install [tampermonkey](https://chrome.google.com/webstore/detail/tampermonkey/dhdgffkkebhmkfjojejmpbldmpobfkfo?hl=en)
 
 2. Navigate to the script that you would like to install in this repository and open it up.
@@ -52,3 +52,26 @@ So you found a style you like, here's how to install it!
 4. Click "Install". This completes the tampermonkey script installation.
 
 NOTE: If you do not see the "Install" button on this page then the script probably isn't a ".user.js" file and therefore does not interface with tampermonkey's installer.
+
+### Exporting and Importing Scripts
+Once you have all of the tampermonkey scripts that you normally use installed, you can export them as a script file. This allows you to import all of the scripts at the same time using that file later, which is much faster than installing them one by one through github.
+
+Exporting:
+1. Open the tampermonkey dashboard by clicking on the extension icon and then clicking "dashboard" that appears near bottom of the dropdown menu.
+
+2. Click on the "Utilities" tab of the dashboard.
+
+3. Under "File" (or whatever method you want to use to export) click "Export"
+
+4. Save the file that it exports. Any file location that can be accessed from any computer is a good place for this. Your personal network drive is a good example.
+
+Importing:
+1. Open the tampermonkey dashboard by clicking on the extension icon and then clicking "dashboard" that appears near bottom of the dropdown menu.
+
+2. Click on the "Utilities" tab of the dashboard.
+
+3. Under "File" (or whatever method you want to use to export) click "Choose File".
+
+4. Select your export file.
+
+5. Click "Import" at the top of the tampermonkey window after it detects all of your scripts to import.
